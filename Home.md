@@ -3,7 +3,7 @@
 
 | Name|Address |Hobbies |Image |
 |---|--- |--- |---|
-|Suyash Desai| Bhagyanagar Belgaum| Riding, Playing(Football, Cricket)|<img src="https://user-images.githubusercontent.com/97151783/148635203-782d6e22-bca9-4654-bd5d-5dcc07bd844c.jpg" weidth=150 height=250 />
+|Suyash Desai| Bhagyanagar Belgaum| Bike Riding, Playing(Football, Cricket)|<img src="https://user-images.githubusercontent.com/97151783/148635203-782d6e22-bca9-4654-bd5d-5dcc07bd844c.jpg" weidth=150 height=250 />
 |Narendra Jamkhandi| Arbhavi tq:gokak dst : Belagavi| Travelling , Bike riding|<img src="https://user-images.githubusercontent.com/97151783/148635223-a4c448e8-e697-4fc3-b2e2-01ece26390ec.jpg" weidth=300 height=300 />
 |Ishwargoud Patil| Aigali tq:Athani dst:Belgaum| Playing, cycling |<img src="https://user-images.githubusercontent.com/97151783/148635252-3947b118-a37e-49bd-8733-33073545347b.jpg" weidth=300 height=300 />
 |Ritesh Patil| Sant rohidas nagar angol Belgaum|Drawing , speech|<img src="https://user-images.githubusercontent.com/97151783/148635280-e8a4576c-e4cf-44b5-aca4-4f8f49866ffa.jpg" weidth=200 height=250 />
